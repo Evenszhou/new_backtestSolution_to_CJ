@@ -1,0 +1,222 @@
+{
+  "as_of": "20260702",
+  "pool_size": 140,
+  "n_entries": 21,
+  "criterion": "growth watchlist: largest-mv per tushare industry with old-economy/non-growth removed, plus user-pinned growth names",
+  "mv_unit": "亿元",
+  "representatives": [
+    {
+      "sector": "电气设备",
+      "code": "300750",
+      "ts_code": "300750.SZ",
+      "name": "宁德时代",
+      "total_mv_yi": 17689.91,
+      "circ_mv_yi": 16276.69,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 12
+    },
+    {
+      "sector": "半导体",
+      "code": "688981",
+      "ts_code": "688981.SH",
+      "name": "中芯国际",
+      "total_mv_yi": 12336.12,
+      "circ_mv_yi": 2881.37,
+      "market": "科创板",
+      "n_stocks_in_pool_sector": 12
+    },
+    {
+      "sector": "元器件",
+      "code": "300408",
+      "ts_code": "300408.SZ",
+      "name": "三环集团",
+      "total_mv_yi": 2840.25,
+      "circ_mv_yi": 2771.05,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 9
+    },
+    {
+      "sector": "电气设备",
+      "code": "300274",
+      "ts_code": "300274.SZ",
+      "name": "阳光电源",
+      "total_mv_yi": 2650.39,
+      "circ_mv_yi": 2029.5,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 12,
+      "user_pinned": true
+    },
+    {
+      "sector": "小金属",
+      "code": "002460",
+      "ts_code": "002460.SZ",
+      "name": "赣锋锂业",
+      "total_mv_yi": 1341.67,
+      "circ_mv_yi": 775.06,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 2
+    },
+    {
+      "sector": "汽车配件",
+      "code": "601689",
+      "ts_code": "601689.SH",
+      "name": "拓普集团",
+      "total_mv_yi": 986.22,
+      "circ_mv_yi": 986.22,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 5
+    },
+    {
+      "sector": "航空",
+      "code": "600118",
+      "ts_code": "600118.SH",
+      "name": "中国卫星",
+      "total_mv_yi": 963.73,
+      "circ_mv_yi": 963.73,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 6
+    },
+    {
+      "sector": "通信设备",
+      "code": "600105",
+      "ts_code": "600105.SH",
+      "name": "永鼎股份",
+      "total_mv_yi": 821.79,
+      "circ_mv_yi": 821.79,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 1
+    },
+    {
+      "sector": "专用机械",
+      "code": "300751",
+      "ts_code": "300751.SZ",
+      "name": "迈为股份",
+      "total_mv_yi": 742.8,
+      "circ_mv_yi": 513.62,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 9
+    },
+    {
+      "sector": "专用机械",
+      "code": "300450",
+      "ts_code": "300450.SZ",
+      "name": "先导智能",
+      "total_mv_yi": 644.91,
+      "circ_mv_yi": 600.69,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 9,
+      "user_pinned": true
+    },
+    {
+      "sector": "互联网",
+      "code": "300418",
+      "ts_code": "300418.SZ",
+      "name": "昆仑万维",
+      "total_mv_yi": 585.33,
+      "circ_mv_yi": 535.36,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 1
+    },
+    {
+      "sector": "矿物制品",
+      "code": "688300",
+      "ts_code": "688300.SH",
+      "name": "联瑞新材",
+      "total_mv_yi": 504.14,
+      "circ_mv_yi": 504.14,
+      "market": "科创板",
+      "n_stocks_in_pool_sector": 2
+    },
+    {
+      "sector": "软件服务",
+      "code": "300454",
+      "ts_code": "300454.SZ",
+      "name": "深信服",
+      "total_mv_yi": 404.37,
+      "circ_mv_yi": 269.86,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 8
+    },
+    {
+      "sector": "医疗保健",
+      "code": "300347",
+      "ts_code": "300347.SZ",
+      "name": "泰格医药",
+      "total_mv_yi": 391.42,
+      "circ_mv_yi": 257.52,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 7
+    },
+    {
+      "sector": "IT设备",
+      "code": "001339",
+      "ts_code": "001339.SZ",
+      "name": "智微智能",
+      "total_mv_yi": 310.08,
+      "circ_mv_yi": 153.06,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 3
+    },
+    {
+      "sector": "电器仪表",
+      "code": "603662",
+      "ts_code": "603662.SH",
+      "name": "柯力传感",
+      "total_mv_yi": 207.31,
+      "circ_mv_yi": 207.31,
+      "market": "主板",
+      "n_stocks_in_pool_sector": 6
+    },
+    {
+      "sector": "化工原料",
+      "code": "688353",
+      "ts_code": "688353.SH",
+      "name": "华盛锂电",
+      "total_mv_yi": 188.45,
+      "circ_mv_yi": 188.45,
+      "market": "科创板",
+      "n_stocks_in_pool_sector": 7
+    },
+    {
+      "sector": "化学制药",
+      "code": "688166",
+      "ts_code": "688166.SH",
+      "name": "博瑞医药",
+      "total_mv_yi": 143.86,
+      "circ_mv_yi": 143.86,
+      "market": "科创板",
+      "n_stocks_in_pool_sector": 2
+    },
+    {
+      "sector": "生物制药",
+      "code": "688062",
+      "ts_code": "688062.SH",
+      "name": "迈威生物",
+      "total_mv_yi": 136.61,
+      "circ_mv_yi": 62.44,
+      "market": "科创板",
+      "n_stocks_in_pool_sector": 2
+    },
+    {
+      "sector": "化纤",
+      "code": "300777",
+      "ts_code": "300777.SZ",
+      "name": "中简科技",
+      "total_mv_yi": 116.17,
+      "circ_mv_yi": 111.59,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 1
+    },
+    {
+      "sector": "电器仪表",
+      "code": "301413",
+      "ts_code": "301413.SZ",
+      "name": "安培龙",
+      "total_mv_yi": 95.29,
+      "circ_mv_yi": 56.89,
+      "market": "创业板",
+      "n_stocks_in_pool_sector": 6,
+      "user_pinned": true
+    }
+  ]
+}
